@@ -4,4 +4,4 @@ This repo hosts only the privacy policy page for Nepal News App, via GitHub Page
 
 It is intentionally separate from the app's main source repo so the app code can stay private while this policy page remains publicly reachable (required by Google Play).
 
-**Live URL** (after Pages is enabled): `https://YOUR_USERNAME.github.io/REPO_NAME/`
+**Live URL** (after Pages is enabled): `https://nepal-apps.github.io/nna-policy-page/`
